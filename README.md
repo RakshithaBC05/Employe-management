@@ -42,3 +42,24 @@ Import `postman/Employee-Management.postman_collection.json`, then run the colle
 - `Empno` is INT in SQL, so the ID type is `Integer` in Entity, DTO and `JpaRepository<Employee, Integer>`.
 - Experience report: `cutoffDate = LocalDate.now().minusYears(years)`, using `findByDojBefore(cutoffDate)`.
 - Screenshots for submission: take them of the UI, Postman runs and MySQL `SELECT * FROM Employee;`.
+
+
+
+<img width="1917" height="917" alt="Screenshot 2026-12-06 191842" src="https://github.com/user-attachments/assets/0d8939ff-8876-4c52-b03b-dcfbb760ef10" />
+
+
+
+<img width="1917" height="897" alt="Screenshot 2026-12-06 192050" src="https://github.com/user-attachments/assets/f7766ed5-c8ab-42e4-90b7-53f27a5f156f" />
+
+<img width="1917" height="912" alt="Screenshot 2026-12-06 192106" src="https://github.com/user-attachments/assets/9ba49025-376e-4117-9d0e-68fad2a7ccc4" />
+
+<img width="1917" height="906" alt="Screenshot 2026-12-06 192207" src="https://github.com/user-attachments/assets/ed054a9f-8db2-4cd9-9fd9-eed149e07a8d" />
+
+
+<img width="1917" height="913" alt="Screenshot 2026-12-06 192143" src="https://github.com/user-attachments/assets/4b704907-391c-4527-85f8-ec83dc1eb28f" />
+
+
+
+
+
+
